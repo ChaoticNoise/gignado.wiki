@@ -23,6 +23,12 @@ port=5432
 12. ``sudo sudo -u postgres psql``
 ```
 CREATE ROLE ubuntu SUPERUSER LOGIN;
+UPDATE pg_database SET datistemplate = FALSE WHERE datname = 'template1';
+DROP DATABASE template1;
+CREATE DATABASE template1 WITH TEMPLATE = template0 ENCODING = 'UNICODE';
+UPDATE pg_database SET datistemplate = TRUE WHERE datname = 'template1';
+\c template1
+VACUUM FREEZE;
 \q
 ```
 10. ``gem install bundler --no-rdoc --no-ri``
