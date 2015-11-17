@@ -1,13 +1,26 @@
+### Create C9 Project
 1. Link to your github account
 2. Select Repositories from left side menu
 2. Clone from ChaoticNoise/gignado
 3. Choose Custom Workspace
+
+### Install Ruby 2.2.3
 4. ``rvm install ruby-2.2.3``
-3. ``vi .ruby-env``
-    GOOGLE_CLIENT_ID=your_google_client_id
-    GOOGLE_CLIENT_SECRET=your_google_client_secret
 4. ``vi .ruby-version``
-    ruby-2.2.3
+```
+ruby-2.2.3
+```
+
+### Install Gems
+10. ``gem install bundler --no-rdoc --no-ri``
+11. ``bundle install``
+
+
+
+
+
+
+### Install Postgresql 9.4
 5. ``sudo vi /etc/apt/sources.list.d/pgdg.list``
     deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
 6. ``wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -``
@@ -31,12 +44,18 @@ UPDATE pg_database SET datistemplate = TRUE WHERE datname = 'template1';
 VACUUM FREEZE;
 \q
 ```
-10. ``gem install bundler --no-rdoc --no-ri``
-11. ``bundle install``
 12. ``rake db:setup``
 
 ### Run Server
 1. Run => Run with => Ruby on Rails (Default)
 2. Open your browser to the URL specified.
 <https://gignado-your_username.c9users.io>
+
+### Setup Google Authentication
+
+3. ``vi .ruby-env``
+```
+GOOGLE_CLIENT_ID=your_google_client_id
+GOOGLE_CLIENT_SECRET=your_google_client_secret
+```
 
