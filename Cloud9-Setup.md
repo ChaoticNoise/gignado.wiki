@@ -5,35 +5,28 @@
 3. Choose Custom Workspace
 
 ### Install Ruby 2.2.3
-4. ``rvm install ruby-2.2.3``
-4. ``vi .ruby-version``
-```
-ruby-2.2.3
-```
+1. ``rvm install ruby-2.2.3``
+2. ``echo ruby-2.2.3 > .ruby-version``
+
 
 ### Install Gems
-10. ``gem install bundler --no-rdoc --no-ri``
-11. ``bundle install``
-
-
-
-
-
+1. ``gem install bundler --no-rdoc --no-ri``
+2. ``bundle install``
 
 ### Install Postgresql 9.4
-5. ``sudo vi /etc/apt/sources.list.d/pgdg.list``
+1. ``sudo vi /etc/apt/sources.list.d/pgdg.list``
     deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
-6. ``wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -``
-7. ``sudo apt-get update``
-8. ``sudo apt-get install colordiff``
-9. ``sudo apt-get remove postgresql-9.3``
-9. ``sudo apt-get install postgresql-9.4``
-10. ``sudo vi /etc/postgresql/9.4/main``
+2. ``wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -``
+3. ``sudo apt-get update``
+4. ``sudo apt-get install colordiff``
+5. ``sudo apt-get remove postgresql-9.3``
+6. ``sudo apt-get install postgresql-9.4``
+7. ``sudo vi /etc/postgresql/9.4/main``
 ```
 port=5432
 ```
-11. ``sudo service postgresql restart``
-12. ``sudo sudo -u postgres psql``
+8. ``sudo service postgresql restart``
+9. ``sudo sudo -u postgres psql``
 ```
 CREATE ROLE ubuntu SUPERUSER LOGIN;
 UPDATE pg_database SET datistemplate = FALSE WHERE datname = 'template1';
@@ -44,14 +37,14 @@ UPDATE pg_database SET datistemplate = TRUE WHERE datname = 'template1';
 VACUUM FREEZE;
 \q
 ```
-12. ``rake db:setup``
+10. ``rake db:setup``
 
 ### Setup Google Authentication
 1. <https://console.developers.google.com/apis/credentials>
 2. Select Gignado Authentication
 3. Note the Client ID & Secret Key
 4. Add a new authorized redirect URL for C9: https://gignado-your_username.c9users.io
-3. ``vi .ruby-env``
+5. ``vi .ruby-env``
 ```
 GOOGLE_CLIENT_ID=your_google_client_id
 GOOGLE_CLIENT_SECRET=your_google_client_secret
