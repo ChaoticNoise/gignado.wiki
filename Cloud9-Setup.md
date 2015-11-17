@@ -35,3 +35,8 @@ VACUUM FREEZE;
 11. ``bundle install``
 12. ``rake db:setup``
 
+### Run Server
+1. Run => Run with => Ruby on Rails (Default)
+2. Open your browser to the URL specified.
+<https://gignado-your_username.c9users.io>
+
