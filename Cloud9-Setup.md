@@ -15,7 +15,9 @@
 
 ### Install Postgresql 9.4
 1. ``sudo vi /etc/apt/sources.list.d/pgdg.list``
-    deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
+```
+deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
+```
 2. ``wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -``
 3. ``sudo apt-get update``
 4. ``sudo apt-get install colordiff``
