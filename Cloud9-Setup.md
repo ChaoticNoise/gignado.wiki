@@ -46,16 +46,20 @@ VACUUM FREEZE;
 ```
 12. ``rake db:setup``
 
-### Run Server
-1. Run => Run with => Ruby on Rails (Default)
-2. Open your browser to the URL specified.
-<https://gignado-your_username.c9users.io>
-
 ### Setup Google Authentication
-
+1. <https://console.developers.google.com/apis/credentials>
+2. Select Gignado Authentication
+3. Note the Client ID & Secret Key
+4. Add a new authorized redirect URL for C9: https://gignado-your_username.c9users.io
 3. ``vi .ruby-env``
 ```
 GOOGLE_CLIENT_ID=your_google_client_id
 GOOGLE_CLIENT_SECRET=your_google_client_secret
 ```
+
+### Run Server
+1. Run => Run with => Ruby on Rails (Default)
+2. Open your browser to the URL specified.
+<https://gignado-your_username.c9users.io>
+
 
