@@ -1,24 +1,31 @@
 1. Link to your github account
+2. Select Repositories from left side menu
 2. Clone from ChaoticNoise/gignado
-3. Create file in workspace: .ruby-env
-```
-GOOGLE_CLIENT_ID=your_google_client_id
-GOOGLE_CLIENT_SECRET=your_google_client_secret
-```
-4. Create file in workspace: .ruby-version
-```
-ruby-2.2.3
-```
+3. Choose Custom Workspace
+4. ``rvm install ruby-2.2.3``
+3. ``vi .ruby-env``
+    GOOGLE_CLIENT_ID=your_google_client_id
+    GOOGLE_CLIENT_SECRET=your_google_client_secret
+4. ``vi .ruby-version``
+    ruby-2.2.3
 5. ``sudo vi /etc/apt/sources.list.d/pgdg.list``
-```
-deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
-```
+    deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
 6. ``wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -``
 7. ``sudo apt-get update``
-
 8. ``sudo apt-get install colordiff``
+9. ``sudo apt-get remove postgresql-9.3``
 9. ``sudo apt-get install postgresql-9.4``
-10. ``gem install bundler``
+10. ``sudo vi /etc/postgresql/9.4/main``
+```
+port=5432
+```
+11. ``sudo service postgresql restart``
+12. ``sudo sudo -u postgres psql``
+```
+CREATE ROLE ubuntu SUPERUSER LOGIN;
+\q
+```
+10. ``gem install bundler --no-rdoc --no-ri``
 11. ``bundle install``
 12. ``rake db:setup``
 
