@@ -23,7 +23,7 @@ deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
 4. ``sudo apt-get install colordiff``
 5. ``sudo apt-get remove postgresql-9.3``
 6. ``sudo apt-get install postgresql-9.4``
-7. ``sudo vi /etc/postgresql/9.4/main``
+7. ``sudo vi /etc/postgresql/9.4/main/postgresql.conf``
 ```
 port=5432
 ```
