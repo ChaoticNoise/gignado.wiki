@@ -53,8 +53,10 @@ GOOGLE_CLIENT_SECRET=your_google_client_secret
 ```
 
 ### Run Server
-1. Run => Run with => Ruby on Rails (Default)
-2. Open your browser to the URL specified.
+```
+bundle exec rails s -p $PORT -b $IP
+```
+2. Ether click on the Preview button or Open your browser to your application:
 <https://gignado-your_username.c9users.io>
 
 
