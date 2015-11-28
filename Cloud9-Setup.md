@@ -52,7 +52,7 @@ VACUUM FREEZE;
 2. Select Gignado Authentication
 3. Note the Client ID & Secret Key
 4. Add a new authorized redirect URL for C9: https://gignado-yourusername.c9users.io/members/auth/google_oauth2/callback
-5. ``vi .ruby-env``
+5. ``vi ~/workspace/.ruby-env``
 ```
 GOOGLE_CLIENT_ID=your_google_client_id
 GOOGLE_CLIENT_SECRET=your_google_client_secret
