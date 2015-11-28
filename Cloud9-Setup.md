@@ -47,12 +47,13 @@ VACUUM FREEZE;
 1. <https://console.developers.google.com/apis/credentials>
 2. Select Gignado Authentication
 3. Note the Client ID & Secret Key
-4. Add a new authorized redirect URL for C9: https://gignado-yourusername.c9users.io/members/auth/google_oauth2/callback
+4. Add a new authorized redirect URL for C9: https://gignado-yourusername.c9users.io/members/auth/google_oauth2/callback (N.B. - this sometimes doesn't save: try clicking save twice until you see the button respond)
 5. ``vi ~/workspace/.ruby-env``
 ```
 GOOGLE_CLIENT_ID=your_google_client_id
 GOOGLE_CLIENT_SECRET=your_google_client_secret
 ```
+6. Enact the ruby variables by re-entering the directory `cd .. ; cd workspace`
 
 ### Run Server
 1. I've written a script you can run: bin/c9. This runs the following command
@@ -62,4 +63,11 @@ bundle exec rails s -p $PORT -b $IP
 2. Ether click on the Preview button or Open your browser to your application:
 <https://gignado-yourusername.c9users.io>
 
-
+### Activate your test account
+1. Sign in to your instance of the app with google, and you'll see "Your account is not active."
+2. In a terminal window, run `rails c` and past the following commands:
+```
+u = Member.last
+u.activated_at = Time.now
+u.save
+```
