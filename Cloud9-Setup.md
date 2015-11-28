@@ -11,9 +11,9 @@
 ### Setup RVM to load on terminal
 1. ``vi ~/.bashrc``
 2. Add the following line to the bottom of the .bashrc file:
-    ```
-    rvm in ~/workspace
-    ```
+```
+rvm in ~/workspace
+```
 
 ### Install Gems
 1. ``gem install bundler --no-rdoc --no-ri``
@@ -21,9 +21,9 @@
 
 ### Install Postgresql 9.4
 1. ``sudo vi /etc/apt/sources.list.d/pgdg.list``
-    ```
-    deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
-    ```
+```
+deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
+```
 2. ``wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -``
 3. ``sudo apt-get update``
 4. ``sudo apt-get install colordiff``
