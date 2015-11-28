@@ -8,6 +8,12 @@
 1. ``rvm install ruby-2.2.3``
 2. ``echo ruby-2.2.3 > .ruby-version``
 
+### Setup RVM to load on terminal
+1. ``vi ~/.bashrc``
+2. Add the following line to the bottom of the .bashrc file:
+```
+rvm in ~/workspace
+```
 
 ### Install Gems
 1. ``gem install bundler --no-rdoc --no-ri``
@@ -53,10 +59,11 @@ GOOGLE_CLIENT_SECRET=your_google_client_secret
 ```
 
 ### Run Server
+1. I've written a script you can run: bin/c9. This runs the following command
 ```
 bundle exec rails s -p $PORT -b $IP
 ```
 2. Ether click on the Preview button or Open your browser to your application:
-<https://gignado-your_username.c9users.io>
+<https://gignado-yourusername.c9users.io>
 
 
