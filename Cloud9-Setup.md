@@ -9,11 +9,7 @@
 2. ``echo ruby-2.2.3 > .ruby-version``
 
 ### Setup RVM to load on terminal
-1. ``vi ~/.bashrc``
-2. Add the following line to the bottom of the .bashrc file:
-```
-rvm in ~/workspace
-```
+1. ``echo "rvm in ~/workspace" >> ~/.bashrc``
 
 ### Install Gems
 1. ``gem install bundler --no-rdoc --no-ri``
